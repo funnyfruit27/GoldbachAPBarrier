@@ -1,0 +1,45 @@
+GoldbachAPBarrier, 2026. Prepared with OpenAI Codex.
+The Trace modules establish a signed progression obstruction under global Dirichlet GRH.
+Upstream snapshots for lean/Conjectures (default and per-file override)
+https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/49ca6da4d784375fd8d1b5425b01e4de4047b2f2/lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/232c7273b0a737b0f353cc5e3df70687fed1cc41/lean
+Files in lean/Conjectures are unmodified copies of Goldbach-Proofs contributions.
+These include work of Zhe Wei (nabla), Higgsinos/goldbach contributors,
+lixiang90 and contributors, and authors of the platform progression and block-sieve results.
+Source files preserve upstream attributions. The platform snapshot, module names, and
+Git blob IDs are in sources.json. This archive does not include the GRH compiled objects.
+ZwsCheckSieveGoal includes the original problem as background.
+See LICENSE and the individual source notices. No endorsement is implied.
+
+This stage incorporates source files from the Goldbach-Proofs contributors for the Mertens bound under RH, prime sums, and the Alpoge–Aquila marked small-factor estimate. The proof files ZwsCheckHingeAquila and ZwsCheckHingeAxer adapt selected parts of AlpogeAquilaHingeMobiusTotientPowerSaving and FixedModulusZeroClassSquare. Both headers link to the pinned originals. The latter adaptation makes the Mertens little-o input explicit. The former omits the entry importing the platform's Main. The local proof derives both analytic inputs from global Dirichlet GRH. All new profile, transfer, and splitting arguments are in the remaining ZwsCheckHinge files.
+
+The CenterCorrection, CenterMass and CenterConvolution modules adapt and extend the estimates for the Euler correction in ZwsCheckHingeAquila, based on AlpogeAquilaHingeMobiusTotientPowerSaving. See that file for the pinned source and LICENSE for the Apache 2.0 license. The remaining ZwsCheckCenter modules give a new centered cubic argument.
+
+The Quint modules combine the pinned progression estimates in BalanceRow with the finite differences in SpectralChen. QuintCheap uses Mertens' theorem as in BalanceReciprocal. The fifth-degree calculation, threshold transfer and sign arguments are new local work.
+
+The Coupled modules are local work, based on the Quint modules and the progression, prime-counting and counting-interval components in Sieve, Balance and Zero respectively.
+
+Windows series. Total absolute error on disjoint intervals, with 34 upstream modules for Montgomery--Vaughan's Brun--Titchmarsh bound. Upstream code is included byte-for-byte at commit 49ca6da4d784375fd8d1b5425b01e4de4047b2f2. Original notices are retained.
+
+Tune series. Calibrated finite Ramanujan sums and the composite-composite correlation criterion. The local files use the pinned Ramanujan-sum, divisor-counting and AP inputs documented in sources.json.
+
+The Rougher modules estimate total variation over exact small-prime patterns. The original positive-rank problem remains open in this package.
+
+Joint small-prime patterns, the multiplicative shell estimate and the lower count under an assumed miss do not settle Li–Liu. Marked.Remaining is an additional unproved condition.
+
+Twins proves a fixed-power reduction to squarefree composite pairs, assuming global Dirichlet GRH. The positive lower bound Twins.Remaining is an additional unproved hypothesis.
+
+Strip adds elementary Dirichlet convolution, separation around the cutoff, an explicit signed divisor formula and necessary factor conditions. The two sufficient conditions are open.
+
+Sweep proves variation and correlations for a family of short-divisor cutoffs. Its positive-rank application is conditional on a remaining arithmetic inequality.
+
+Crown proves a uniform estimate for removing arbitrary sets of small prime factors and a simultaneous necessary condition for a central miss. It does not prove that the necessary condition is impossible.
+
+Pivot retains signed Mobius coefficients in a weighted Selberg majorant. The cubic second-moment bound is unconditional. The signed lower obstruction under a central miss assumes global GRH and does not dispose of the remaining pointwise hypothesis.
+
+Abel proves a uniform bound on the gcd forms and a quadratic second moment on rough pairs when log N is at most (log z)^2. The witness count uses global GRH and the central miss assumption. The pointwise lower bound remains open.
+
+ProductBox constructs a positive proportion of even integers admitting many ordered pairs of strongly negative three-prime products. Global GRH then refutes three previous auxiliary scarcity criteria. This does not refute the Li-Liu problem.
+
+PrimeMark develops signed loss estimates, finite marginal models, and a uniform central interval exceptional set. The pointwise surplus remains unproved. The secondary snapshot for additional Fourier and Ramanujan modules is 232c7273b0a737b0f353cc5e3df70687fed1cc41 of Goldbach-Proofs, recorded per file in sources.json.
+Midpoint/ contains six unchanged sources from the local PrimeMidpointBounds project of funnyfruit27. The uniform interval arguments use the Fourier analysis, norms and counting inequalities of that project. Original attribution and license notices for dependencies remain applicable. 
