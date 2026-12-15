@@ -4,6 +4,20 @@
 
 Fix the **actual** reflected prime weight on the right. Can a lower bound for the central Goldbach correlation follow just from uniform absolute errors on the left in arithmetic progressions, even if every modulus is available? For signed left weights the answer is no.
 
+## Why we tried interpolation
+
+In the Li–Liu problem we wanted a lower bound for the weighted count $T$ of prime pairs $m,N-m$ in $[3N/8,5N/8]$. Under global Dirichlet GRH, our [two-sided sieve estimate](lean/ZwsCheckPrimeMarkDuoTarget.lean#L40-L49) gives
+
+$$
+T=\tfrac14 N\sigma(N)-(J-G)+o(N\sigma(N)).
+$$
+
+The factor $1/4$ comes from the interval length. Our bounds still allowed the difference $J-G$ between two sieve correlations to absorb the entire main term. Could we estimate $T$ directly from prime counts in arithmetic progressions?
+
+There was a concrete reason to try. For $N\ge 40000$, [exact residue sums for moduli up to $\sqrt N$](lean/ZwsCheckPrimeMarkGridData.lean#L45-L75) determine every weight on this interval. In particular, we can interpolate the known function $\theta(N-m)$ using residue class indicators and express $T$ as a linear combination of the left-hand prime sums.
+
+The key question was how much the interpolation coefficients amplify errors when we replace those sums by their GRH estimates. The result below shows why taking absolute values term by term loses too much, even if we allow larger moduli.
+
 ## Statement
 
 Assume Dirichlet GRH for all moduli, explicitly as `Global`. Write $L=\log N$, $I=[3N/8,5N/8]\cap\mathbb N$, and $\theta(m)=\mathbf1_{m\text{ prime}}\log m$.
